@@ -1,0 +1,974 @@
+備用頻道 (backup),#genre#
+纬来体育,https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
+中视,http://211.72.174.95:8113/0.ts
+华视,http://211.72.174.95:8114/0.ts
+公视,http://211.72.174.95:8116/0.ts
+民视,http://211.72.174.95:8115/0.ts
+台视,http://211.72.174.95:8112/0.ts
+CINEMAX(125),http://125.227.210.55:1001/VideoInput/play.ts
+CNBC(125),http://125.227.210.55:1002/VideoInput/play.ts
+緯來電影(125),http://125.227.210.55:1082/VideoInput/play.ts
+緯來日本(125),http://125.227.210.55:1083/VideoInput/play.ts
+龍祥時代(125),http://125.227.210.55:1084/VideoInput/play.ts
+八大第一(125),http://125.227.210.55:1085/VideoInput/play.ts
+非凡新聞(125),http://125.227.210.55:1086/VideoInput/play.ts
+東森超視(125),http://125.227.210.55:1087/VideoInput/play.ts
+HBO(125),http://125.227.210.55:3013/VideoInput/play.ts
+民視新聞(125),http://125.227.210.55:3017/VideoInput/play.ts
+台視(125),http://125.227.210.55:3018/VideoInput/play.ts
+三立台灣(125),http://125.227.210.55:3020/VideoInput/play.ts
+三立新聞(125),http://125.227.210.55:3022/VideoInput/play.ts
+公視(125),http://125.227.210.55:3024/VideoInput/play.ts
+CNN(125),http://125.227.210.55:3026/VideoInput/play.ts
+CN卡通頻道(125),http://125.227.210.55:3027/VideoInput/play.ts
+中天娛樂(125),http://125.227.210.55:3044/VideoInput/play.ts
+TVBS新聞(125),http://125.227.210.55:3046/VideoInput/play.ts
+TVBS歡樂(125),http://125.227.210.55:3047/VideoInput/play.ts
+TVBS(125),http://125.227.210.55:3048/VideoInput/play.ts
+中視(125),http://125.227.210.55:3049/VideoInput/play.ts
+東森電影(125),http://125.227.210.55:3052/VideoInput/play.ts
+動物星球(125),http://125.227.210.55:3054/VideoInput/play.ts
+東森洋片(125),http://125.227.210.55:3055/VideoInput/play.ts
+ANIMAX(125),http://125.227.210.55:3056/VideoInput/play.ts
+博斯高球I(125),http://125.227.210.55:3059/VideoInput/play.ts
+博斯網球(125),http://125.227.210.55:3060/VideoInput/play.ts
+博斯運動II(125),http://125.227.210.55:3061/VideoInput/play.ts
+東森洋片(125),http://125.227.210.55:3078/VideoInput/play.ts
+中視新聞(125),http://125.227.210.55:3079/VideoInput/play.ts
+中視經典(125),http://125.227.210.55:3080/VideoInput/play.ts
+中視菁采(125),http://125.227.210.55:3081/VideoInput/play.ts
+公視台語(125),http://125.227.210.55:3082/VideoInput/play.ts
+Taiwan Plus(125),http://125.227.210.55:3083/VideoInput/play.ts
+民視第一台(125),http://125.227.210.55:3084/VideoInput/play.ts
+民視台灣台(125),http://125.227.210.55:3085/VideoInput/play.ts
+小公視(125),http://125.227.210.55:3086/VideoInput/play.ts
+客家電視(125),http://125.227.210.55:3087/VideoInput/play.ts
+原住民電視(125),http://125.227.210.55:3088/VideoInput/play.ts
+台視新聞(125),http://125.227.210.55:3089/VideoInput/play.ts
+台視財經(125),http://125.227.210.55:3090/VideoInput/play.ts
+台視綜合(125),http://125.227.210.55:3091/VideoInput/play.ts
+華視教育體育文化(125),http://125.227.210.55:3092/VideoInput/play.ts
+華視新聞資訊(125),http://125.227.210.55:3093/VideoInput/play.ts
+國會頻道1(125),http://125.227.210.55:3094/VideoInput/play.ts
+國會頻道2(125),http://125.227.210.55:3095/VideoInput/play.ts
+[V]頻道(125),http://125.227.210.55:4043/VideoInput/play.ts
+cna(125),http://125.227.210.55:4044/VideoInput/play.ts
+東森新聞(125),http://125.227.210.55:4046/VideoInput/play.ts
+TLC旅遊生活(125),http://125.227.210.55:4047/VideoInput/play.ts
+中天綜合(125),http://125.227.210.55:4048/VideoInput/play.ts
+好萊塢電影(125),http://125.227.210.55:4049/VideoInput/play.ts
+AXN(125),http://125.227.210.55:4050/VideoInput/play.ts
+東森財經新聞(125),http://125.227.210.55:4051/VideoInput/play.ts
+東森幼幼(125),http://125.227.210.55:4052/VideoInput/play.ts
+緯來體育(125),rtmp://f13h.mine.nu/sat/tv721
+民視(125),http://125.227.210.55:8093/VideoInput/play.ts
+探索亞洲(125),http://125.227.210.55:8154/VideoInput/play.ts
+Bloomberg(125),http://125.227.210.55:8161/VideoInput/play.ts
+華視(125),http://125.227.210.55:8163/VideoInput/play.ts
+BBC NEWS(125),http://125.227.210.55:8165/VideoInput/play.ts
+博斯運動I(125),http://125.227.210.55:8173/VideoInput/play.ts
+🇹🇼 台湾频道 (tw1),#genre#
+壹新闻,http://caonima.898757.xyz/l/Eu5WGFTvnBk22U3LJvrtmp_i3AYnhMNM0azjijp_GhuefOhoSydVjyEs9ZlzjPAn/index.m3u8
+中天娱乐 CTI Entertaiment,http://caonima.898757.xyz/l/BTphkr6zawFn3_g81-ostooJGrOfgFjL9dNxrR778nd57T53oZq_BTxOduDJD3mq/index.m3u8
+中天综合 CTI Metro,http://caonima.898757.xyz/l/0PNREsgtfvOtTPKOVsLADKYxH2QN30Q4TNBvVAgHAPzqBHsiRaiJtOAvR2n2YqUg/index.m3u8
+中天亚洲台,http://caonima.898757.xyz/l/RtETPXOWXogincD4IHKRov1zfBcxCGBP5kRMPoDNFCHrE9mcK0Z-Kj-H2MR0LquH/index.m3u8
+HBO_HITS,http://caonima.898757.xyz/l/Aak7g-fDyHDYlnSFZlcLkiwf_GnFNevdJdkZNsmJ-KXbcNdAG_hnXpGnJHkO_b15/index.m3u8
+纬来体育台,http://caonima.898757.xyz/l/dvsmZxb7Qvl2AAOodpL0KiN4QNv5_liiwfz69CXe4t_6Q1O2ipZnidBUGy5f8yZ4/index.m3u8
+年代新闻,http://caonima.898757.xyz/l/9M_qf9dW8jR0Vqz8eGW1H0lqCuHjI-Xi1jKNyBK1Mi5nVAgQJf1vm4-QTH96ugHn/index.m3u8
+纬来日本台,http://caonima.898757.xyz/l/W8S1dsuy9vceBPXWzhzC-1ertJPoTps3-j2-uDJ_YSO0xP1q83A4k7AlnkLdQUfc/index.m3u8
+纬来电影台,http://caonima.898757.xyz/l/SAob9mcN4ItGseKmCb5qbteKhJ7S2BmmUxX4fM97FKhbrQE9S1mH5Gg8vllCSRnI/index.m3u8
+纬来体育台,http://caonima.898757.xyz/l/AVo_Zc7jI56CuGuwDg_PA_mIUbc3EgumKts86Zz8b1_YRCPPxqCqvvGJ4f444Hq1/index.m3u8
+纬来综合台,http://caonima.898757.xyz/l/_uy8ohRJOnvcNMk-VlBVtTo-SSLamGyWk2jdrD_bOS3kvkMoO3ZQqZy9kZ0vP8WR/index.m3u8
+纬来育乐,http://caonima.898757.xyz/l/DA7ilxTcB0IEaTvZi3t9u8z0rj3DPOniTUTWp0d55YJGRfROSXp2049V8l2hSwlH/index.m3u8
+纬来精彩,http://caonima.898757.xyz/l/M_zKsSo25BcPgEi1GNTQH5WXuvnnttaJ96qk5rqvOGnurLPZAA5zLuzmWtOBuIOJ/index.m3u8
+龙祥时代,http://caonima.898757.xyz/l/CNUK4ieBxl9Ikgu-D853Y1Zt9BWFHgsj35H8cgMwChTUMS9lSYmzxm6zXQA8ONsT/index.m3u8
+龍華電影台,http://caonima.898757.xyz/l/x5QTTWvrKJ0stc1hSjfBOAq2yJgiB-yw8CNeh_JvhLrw_Yv2Ey8LKSk7n9MUHuIq/index.m3u8
+龍華經典台,http://caonima.898757.xyz/l/BFYfnFi36zShb93WV6GX_1n1zGNwMVVTDv1tg3YDCFWKflUxfeDz1lU-eFaYajBP/index.m3u8
+龍華偶像台,http://caonima.898757.xyz/l/PhHehHOoZ5nLoGvPpjgfgP0SCGFs6lMfVaCx95q6QB0yYxqsV_DDQpMNyc1auG_e/index.m3u8
+龍華日韓台,http://caonima.898757.xyz/l/ryBumeCfryajM9A1eTTDDRpp2aYsw3YmbEo_xrhfPrFc0OEgB6g2d6LsETV7_Vtc/index.m3u8
+龍華戲劇台,http://caonima.898757.xyz/l/tCvEwRjosNFOUEKf4pM6333gZJYkwdfZNl3sUxyDUeggddAYO9-1Kft0EY9rDsMT/index.m3u8
+龍華洋片台,http://caonima.898757.xyz/l/lYBYt3p2l7YqVibI-kJDR031NRRS1hmZ6VrVqyYdPcGF-dTA6P2iqoVZ65F6uAvu/index.m3u8
+龍華卡通台,http://caonima.898757.xyz/l/X41tjrFW_lBXOOy32bjhznPjN3J5_lLHJYnt9lIU8lD-sssz-cRTK6PqPQxctHZa/index.m3u8
+ARIRANG阿里郎頻道,http://caonima.898757.xyz/l/XNkzLwQQO2sydU5qVcnTV3FyHeULYaaZs7SD9zkXyp2f7llfIiF8tgk7nVUR_KEA/index.m3u8
+fun探索娛樂台,http://caonima.898757.xyz/l/fGMq6Pr2Qlf4NS1sMFA5ynI8L_6aakBH6q45r08kHhKdq-OGNEN6aXDniVNnfqdq/index.m3u8
+Global Trekker,http://caonima.898757.xyz/l/fYltiTzd4qDsr-yR9V2aBemny3dmQ5XWZfB-7XQD4oMf_YQnGtPZmfyqC6Cc6x33/index.m3u8
+INULTRA,http://caonima.898757.xyz/l/ML-4narRlACO9D8B1Gg5EWGpuistfNRNR2DewDviQvpSq7Ep7HooNFPDnb7CR_WQ/index.m3u8
+Nice TV 靖天歡樂台,http://caonima.898757.xyz/l/7dalWVXHcl3lNFHDO9YEqpj_uca3rPlsAJFxyGBVq4vif_GC5pi9qMdTzdyc-Tpt/index.m3u8
+OUTtv,http://caonima.898757.xyz/l/bYmvyvzlluKBzASSopQLp0bCBwpH_t3IFIuL3uZ7DL4cvWg86axfGDa_Wgk3QgqK/index.m3u8
+ROCK Entertainment,http://caonima.898757.xyz/l/Za33lG_D4pX8beDysl5KskWxlQ-7Bii1e_wGNADFNORMIhgkyfm63bHaq67GF2JH/index.m3u8
+TVBS精采台,http://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9NdiB1IqWFZ3dCsdTvxifMcV2mtfEE/index.m3u8
+三立綜合台,http://caonima.898757.xyz/l/NJMyGS1MgpmDcy2Suz5jvgu0bEpqeAXFFxt2mJpgKQhPEtNQZwSR1krhw3EUedN3/index.m3u8
+中天新聞 CTI News,http://caonima.898757.xyz/l/vn6RI6siKYHnF29ri-P-TQ7cw7LVI4CNwK0114i2N6LiL4xI2K4jzABHhOwLLcYn/index.m3u8
+中視,http://caonima.898757.xyz/l/91dHmY8jT6lZzlmhOhG2Ysmy1w7SZ3ePCi7ZwlsH-1Snq1k529Ud9D0rM2NaxOoc/index.m3u8
+人間衛視,http://caonima.898757.xyz/l/R0KY7wYdEVucFwbHac_wixfZKfBbbw6huUFyT_gQjarDSbNCy2bim1XOqQ6ARf5m/index.m3u8
+八大綜藝台,http://caonima.898757.xyz/l/0WSlxM9zuxmo7jQ-t4Y7Nz0p1Uhv2OwTVSQDYpy2vaL9Hf88brfJvZYJSrNFUU6I/index.m3u8
+原住民族電視台,http://caonima.898757.xyz/l/NNJfmIsf-gdCgDP9dPZ0AdrVscSOtAVoeQsZKaRt-QOX-5B1p_lE2yWU8xFJla3K/index.m3u8
+大愛二台,http://caonima.898757.xyz/l/xNg-nI1rjN-5pOuI5dqrIT2X-awWvAdc_y_kDCPw8--2zTyTjTykuFPk9dnHTNcf/index.m3u8
+大愛電視,http://caonima.898757.xyz/l/5a-A8KRrPA0cV5ibObhiP5C_L8Ergm4XF5D-I1KfS-miABWhT2c3GM5jlSk_hMKm/index.m3u8
+好消息,http://caonima.898757.xyz/l/58AF6gSsjU2_45PrgmpfMUFhtw5RxSYzkSfQdnIWHoUNQEOJTzIbcXluMq4BIiYK/index.m3u8
+好消息2台,http://caonima.898757.xyz/l/TPgCpAWVncbizMJPZwo0Ft0jaBBIZso0pJfC_V0NJD1-oMmvpGil4yLLSwicj71S/index.m3u8
+客家電視台,http://caonima.898757.xyz/l/A6xBlMGE-wQ7gpsXKZRMt5FzJEAmP_UxnHkF2UOFwVSAjGzKVQV5sv_sLNLzBM7Q/index.m3u8
+新唐人亞太台,http://caonima.898757.xyz/l/JGWPueEFxVv2HuJ4SRmbuHSOPB4Vf488gheGygr2dM0p_rYwlqB6i2_aZ5YsXxAx/index.m3u8
+東森購物一台,http://caonima.898757.xyz/l/S0HnorM0mavkH6i1Keryh04dl8rtI7GR1evggohykysD92Rd1h_YSitaST0VkXdM/index.m3u8
+東森購物三台,http://caonima.898757.xyz/l/x9eAdoj_yfXj3dd7OhW7q4vNqdezkQDIDr0-5Iz7OapN0CQkOan-sGBE8cS2znrg/index.m3u8
+東森購物二台,http://caonima.898757.xyz/l/XBzae-96FpnfActqx8mOSfmIPk_e7SjHmqNytw1oU9BTIaD5vUPEI_S7ZSQchmCr/index.m3u8
+東森購物四台,http://caonima.898757.xyz/l/hLDFrUYQT4u0jiHjbDzU4H42WUE29r9PW6haN2Py_rHAF9xhEJXMUQ2bT78hbMtb/index.m3u8
+民視,http://caonima.898757.xyz/l/0meI0lS5VcfH5JUDWSd34ri9sUQlBnl8xx24NieYKWc6LQGrlGb805NaEC_gTq1R/index.m3u8
+民視台灣台,http://caonima.898757.xyz/l/7wQlwd_Yrcf9gXSY8ocectx7W2EVn5m76A6wb2NEDtvncRFHcQuKwsdkO6_5jrW8/index.m3u8
+民視第一台,http://caonima.898757.xyz/l/xkVrcedT0taDV101KhgOKd7oGxsPxR_DAp3gxQeAbNQOCb_EzcSifMVCnUE_VR-h/index.m3u8
+華視,http://caonima.898757.xyz/l/S5umkuhozwoukwCmWim3FExQ2c-cGTVREfgYtdZF6n1iap7Jaoh6M44LD3yUDnYI/index.m3u8
+靖天綜合台,http://caonima.898757.xyz/l/yhRtosk8apvevQF21FUlFISJ6mr3zZFmnuITiX3xfVaUWq6f2RA5qPVr7szM9CWE/index.m3u8
+韓國娛樂台 KMTV,http://caonima.898757.xyz/l/Nndhskl7GnMSX-9sxyoMDWsdjR4xCLQleEV3xQ0VcVf8r185CwaGBOVe82jmZCKg/index.m3u8
+CLASSICA 古典樂,http://caonima.898757.xyz/l/rZVW_uUnzkL55pIFESMlhfhrkwVYG0ZZ4yHAAabW57cY0uHghjoz7oOSVKtgqtyf/index.m3u8
+KLT-靖天國際台,http://caonima.898757.xyz/l/t3pbRySu7l9UCrjBcZkB-t9fRbRpxuIuVYybmbZGYhaysmiCkTNZsHYt-hJuQ6uu/index.m3u8
+Lifetime 娛樂頻道,http://caonima.898757.xyz/l/S-uLKYDU-k9BQOPYplgYZSumt2Nyw5HSJrzU4M9_Aw8aopzX3nu95h-7_cftgp_y/index.m3u8
+Mezzo Live HD,http://caonima.898757.xyz/l/ITJZ6adbnYVASmnip9icy-qlBC6frSb-Sm_LrCU3iIQCcWBT-wXuq6nhcZIV4eTB/index.m3u8
+TRACE Urban,http://caonima.898757.xyz/l/UmrUQQKUSb_3be_dNuIiW57Ipli7KJ01oJjVcIJe-e822jGRl4o71aiHkc7DOlwA/index.m3u8
+TVBS歡樂台,http://caonima.898757.xyz/l/owcxzrIICovlCU5ci3u7DF7gSXDSpN5-7HIbPZ4PJIVRNguBwzWXOg1mgzCGkRId/index.m3u8
+民視綜藝台,http://caonima.898757.xyz/l/M-iDadYfXq8aUkA4RT8D2-vAAKwSEe-BbmzELBcTsiSOuQB_T2NE0TuaQ7zhdxc-/index.m3u8
+灣聲線上音樂廳,http://caonima.898757.xyz/l/MEJgLP54L_LKMT7QIAIaD-PhX-mKjPdbxSg0iF7APmBQSAXpZaA5S5rsdxXOVlgU/index.m3u8
+豬哥亮歌廳秀,http://caonima.898757.xyz/l/fKium5i380uGYHBaTCh_d1ql7pjAFQGjI1p2yQIYM2gbnv-bzV6dsSr_sOX_-2-W/index.m3u8
+電影原聲台CMusic,http://caonima.898757.xyz/l/DpfnneXYjw25gcl2sg7nKjKvC6mdAydBZ9UZ4rz3K3dXDbpgOcpgpXXYum8GQUal/index.m3u8
+靖天日本台,http://caonima.898757.xyz/l/fjGR2IjzQiovHSWMEDZsidv9QeEuBSrMIRcqeQzkEz5OWWVz78D7xtrIVkTV2lAN/index.m3u8
+靖天育樂台,http://caonima.898757.xyz/l/2kzmbNBQU4ouCdr9-QwKMfZakqJ_f7oS-xxSUS4viQ33UxfuV-xQUSzcrK0r3Vh_/index.m3u8
+靖天資訊台,http://caonima.898757.xyz/l/ZqSmEeFd45q43HsTUinjOPf4UxEj49_9_LXPmyKfhBrUZfslvLYbHiMgqjlmbjHX/index.m3u8
+DreamWorks 夢工廠動畫,http://caonima.898757.xyz/l/mzj_g7rnC1GgCQRSRm4CsWCrocHR5-Sbt8G7sRLxlwDQqIN3j9ocPhd1_n1gA10R/index.m3u8
+ELTV生活英語台,http://caonima.898757.xyz/l/GAIzk2W7uD0vY4r2a0nC-BMiFBWPCr7OeL2O05FGZoURs9rokONDLqfxCnN0e_gp/index.m3u8
+LiveABC互動英語頻道,http://caonima.898757.xyz/l/QM-7FcBtI8cnA2iylxjSCPSUDjsmamIinoMAi8AJRLtpxLSHPPNF2GJVCyWCBsVH/index.m3u8
+MOMO親子台,http://caonima.898757.xyz/l/npe4q7YFE_2oDf6OzzqkONLW2oyhqEMgJXNcIRsUEAaqpzt9oTZPquVKangkN8Kx/index.m3u8
+Nick Jr. 兒童頻道,http://caonima.898757.xyz/l/sKWDj6vjT53rpIF0UBuiX48xS_GEbGVporYZEXFCZXfdBLMg9QDCktFbt3rER9n6/index.m3u8
+尼克兒童頻道,http://caonima.898757.xyz/l/Rl-yXsWbnreoxA03oYFGFwIkksx_McqYvw92DtSvnhPymQzczBA0SILQaPcDWjif/index.m3u8
+精選動漫台,http://caonima.898757.xyz/l/2KhM8v5NRCbLKaym8bFPdskmKLZXPwW1zGIKpntGS1Vo-I1HOQPneOavXkgD0x8Y/index.m3u8
+經典卡通台,http://caonima.898757.xyz/l/6ciosIMG1GWI1h66qyR8oZ28WunIuDnKUjUh5jGlRaW3hum90FZfFROfdWbxZ83y/index.m3u8
+達文西頻道,http://caonima.898757.xyz/l/Fbrnirt7HtM16pICtsIrP2idrKDXCp2kSzv-ekrJqQ_wWdEdQrQ9RA6OSNhpCiVA/index.m3u8
+靖天卡通台,http://caonima.898757.xyz/l/sO8E8Szn8z1gkJf27FkBCTyEgCIQ55ERC1JiE1CjEHB34rdnKI6-5EYm02rmWxd6/index.m3u8
+靖洋卡通Nice Bingo,http://caonima.898757.xyz/l/fvVhLiR3WW-8es6nTskN-M41y5LBLgghH5cT0ITWS07t_aS88lCjHRcKtycEOqpE/index.m3u8
+ABC Australia 澳洲公廣頻道,http://caonima.898757.xyz/l/ZaG98bPEexsuJuZRX3aNteaylWNP6rOdseyckOpl_TGnhMHdYPyspPlHnaGM3NtT/index.m3u8
+Bloomberg TV,http://caonima.898757.xyz/l/QWF30PKU8Hft5ZK5GQKM6QNKHHVxn51_mwmpotiRwS2icIR8DqVqzysrHKswSpmD/index.m3u8
+CNBC Asia 財經台,http://caonima.898757.xyz/l/Vau19tpeQrHoSXnum0DjIcfP1mu-zQcDhwHXZOSxjPqAv1zCrnI1jr6BORhxaJJE/index.m3u8
+DW德國之聲,http://caonima.898757.xyz/l/FBAPs0LZ8aBGRPQAEbrifcP_h9UqElORkoEkceZio5w7sdbH9WY-eJVBaqluCjIb/index.m3u8
+FRANCE24 英文台,http://caonima.898757.xyz/l/S6ez_xejMQfS9j--SQsElWLnBimyVS_AvVGpnI3p6_GTEyxzRfbUDfgNI6py6M78/index.m3u8
+NHK WORLD-JAPAN,http://caonima.898757.xyz/l/QPdBAD0mtSsygkaAqP5MUMlWjWqGyW-BXRdXw-Lmqnyr8plwZSzH7dmtlptG5v70/index.m3u8
+SBN全球財經台,http://caonima.898757.xyz/l/cZ_TCyT5wqts7ngte4BUTQCR-w-EArS1P3mjde7rZL2IrpzvyWVUvWj8xphaK2Co/index.m3u8
+TVBS,http://caonima.898757.xyz/l/LKfz1Z10xupyOIRLeCwk9qZBNj0u2QrRZgHsQwhCgqIMlYXSGVOm88HMcAj75gKh/index.m3u8
+TVBS新聞,http://caonima.898757.xyz/l/Jr3pJ_F1NvrV7ms3f_i01xZFpSh9bORBcVlWb0OohLcQx79ejL0SKgW08IYjV2mJ/index.m3u8
+三立新聞iNEWS,http://caonima.898757.xyz/l/AywmrsrtoWTYK9xaKB44_-u18jE9HrFmo_o5tX4XjUEBKeU6Qb0Q9PZI9Glm9_v6/index.m3u8
+中視新聞,http://caonima.898757.xyz/l/RUIPJK-fRP7fkbTltpzL0HZeySB_aROcqTsOKAVTP_8AsS81nPlxEKKTTM-8BwEn/index.m3u8
+半島國際新聞台,http://caonima.898757.xyz/l/DPIrL9LRgB81b1UPAOdFz8UZ42Fd6xSgq7059Piv8BRA0AOKFN5NE6rIUmVA3TG9/index.m3u8
+寰宇新聞台,http://caonima.898757.xyz/l/wMjf2JuDXbCtoAIfb_pxtFeyIt-_hEzuLFHv5JIsTC0JgFY461iVmLHXOVyzKpaF/index.m3u8
+寰宇新聞台灣台,http://caonima.898757.xyz/l/ag4mWLZGOUYPN3EM_kwALOqfoacE-Hk0p6qiJi8lrVzImCmbRVjr2JfgFvFPheAR/index.m3u8
+寰宇財經台,http://caonima.898757.xyz/l/Bd9_EyHpV8zdY4XFuinz98TQ8MRA5JqMIGkzEKmVpa5wJzUBFOslaXjanMWFObAO/index.m3u8
+東森新聞台,http://caonima.898757.xyz/l/n1BAvnACjLLyHMoUhT3tsh1K58sKkofFIipR06UQGFRHcEojRCK2_PGwnPUjhL_L/index.m3u8
+東森財經新聞台,http://caonima.898757.xyz/l/W3iVw_P6SkGx-kIa-Avx8239v2GQhEpTf4plzVHV4sL0yFk9fLaTrhUoXmKwWG9J/index.m3u8
+民視新聞台,http://caonima.898757.xyz/l/5PZ6N1Y2lIj-Qnb0SDkUBSQ6OS2DqTDdmchzcJgqhdNzbjaTQ5NTzmzTysbbPoEA/index.m3u8
+華視新聞,http://caonima.898757.xyz/l/T0IKtlL3XfKfY_KhsjMMS6OWCIjdjCphOvBADVOx9_PZXszdVbXrCKmQIw27T6Ur/index.m3u8
+鏡電視新聞台,http://caonima.898757.xyz/l/ag3lMl9bkdz0M5KjCMEabcyNsB13MCWKt4Foere9LZHuYHJsYV2Xi_WY1k671SBs/index.m3u8
+getwin sport運動台,http://caonima.898757.xyz/l/rMjd1zL0riYse3o2i1p5T1HzFgbi8XLRLCXtweP02qDtPDM80e4Rmbo2utVXoQr7/index.m3u8
+GINX Esports TV,http://caonima.898757.xyz/l/aHZRf22MzjferKJYHPTV2yFbM6Den5k4xyYcNYeRSWEhqmLOwhv2MYnD5svM8t_Q/index.m3u8
+Pet Club TV,http://caonima.898757.xyz/l/B3_PYv3bnYBq39xKRd3sQvHy8PSrUVyVeFIK4QPxT5GDRW8KLu0GRgkyAOzDjIEG/index.m3u8
+TRACE Sport Stars,http://caonima.898757.xyz/l/zd8KNnAq9hbn98GSo_pfBTNCV0iPAJg0fds7052cPrEzLdZUmnt901FifC18NOF3/index.m3u8
+博斯無限二台,http://caonima.898757.xyz/l/MMQPu99IwpDFjXS7a8DBQpGAsGXkXWWmYHqETo1HbdLZUEB_DfQzen-htWkmRZ-l/index.m3u8
+博斯無限台,http://caonima.898757.xyz/l/GHmK3x89E4TpQVrfvSzyENg5S-q1emVUEwxoRia_CZjtX59Sr0PBY99cGAbgikJu/index.m3u8
+博斯網球台,http://caonima.898757.xyz/l/8rwsJotokC781c8P-u1socQgzMVlHaOpXBEvuJ44q0qwhO3gy4bcS8aSuuC9QnOG/index.m3u8
+博斯運動一台,http://caonima.898757.xyz/l/CgKq00AW77v7eJ7vWaHKA1uU7XDzvWgkBcg4DydIPyjMfqQDwbKBzV6yYup3roVY/index.m3u8
+博斯運動二台,http://caonima.898757.xyz/l/Q_lG1EX9MOf6VPQo23_wOAnDmvHU30mct0KEgLGHR7e3wBKe3pHTtuetXSOw-Hpp/index.m3u8
+博斯高球二台,http://caonima.898757.xyz/l/DRHHY9-q2fXC5WuvqhK5VK6JV6zIoAqw45z9oYCXwN7BcrNEK0ayahx-rvjSLIEn/index.m3u8
+博斯高球台,http://caonima.898757.xyz/l/Uvqsjd7Ff50bIW6uVycliTnDAT1OTa4dpWG--dPN97vexFdhkOKiAUIM4Ii_qGsP/index.m3u8
+博斯魅力台,http://caonima.898757.xyz/l/j-qMjrn6rFPW6neYFnf0Cf9t0qtnes8Nxn0bjMlMp9Rix5O5NISVRScJU32H7EZm/index.m3u8
+時尚運動X,http://caonima.898757.xyz/l/oQxAOOos3J-lyOaCb54fNPsSB4pfOVTaD5zoOPFqZFNOPL_lyWCcf-hXLlfX_H9i/index.m3u8
+智林體育台,http://caonima.898757.xyz/l/dPL316PUCGiK0lXS55Ys-MrpDu4PQ1ISfOAEo5XdAYKRnonMag64-6BK4Trm9am3/index.m3u8
+車迷TV,http://caonima.898757.xyz/l/-NWQW7ayMk348tOiw18G2u-sJ2F24WGGA4Z4OHu3_832sblLnm74Pi8em2shburZ/index.m3u8
+CI 罪案偵查頻道,http://caonima.898757.xyz/l/s1gBoSCWZoTt-J7UC3NFdZjAkdasQH__ei5qxuQJLL5hHTQQkGiXK2PBuGhCnAVX/index.m3u8
+History 歷史頻道,http://caonima.898757.xyz/l/CrvoO1NR6X4F_lGC9QFYp2wPJTu64t0XbHVzZx2n8wINA29dpeddYtTLOHSExNr2/index.m3u8
+Love Nature,http://caonima.898757.xyz/l/uHYrhLnI7_jaExTGDzMB1p_26BcA-3Zoc4VvEIVQ2NA9MxCqdd67Gl1p8dBDYm9_/index.m3u8
+LUXE TV Channel,http://caonima.898757.xyz/l/fOgdBEEiyLqYa1MWHJxMDe4rWaGCxPhxjVXA3F0EwXLZ-3LH8yWUmb5ZCRfmAmgE/index.m3u8
+MagellanTV頻道 (麥哲倫頻道),http://caonima.898757.xyz/l/HCB4BPAFcelMKGTemcu30F0kWX_AeYn9tF2FpJIuU_bdSAy-81KFTZN95B166sCV/index.m3u8
+TV5MONDE STYLE HD 生活時尚,http://caonima.898757.xyz/l/EoXga3O6SjHFKowsYfbRYDr3AlNZWAoBMX-nocS86Hmiaz6wMF2ofz6jwAf2f-cX/index.m3u8
+亞洲旅遊台,http://caonima.898757.xyz/l/kKSuqapIqPesvI4MBQg8y1MFfeDAJpeiTv2NZ4ca4FgJPR5DY7uwpGCRjb4DkXNG/index.m3u8
+幸福空間居家台,http://caonima.898757.xyz/l/P1JTLALlaXYOWAqyiNCO_3oRKhDNn9m_8qBPR244AbzJqtY5XaSI2Lfz1CDNxrjN/index.m3u8
+愛爾達生活旅遊台,http://caonima.898757.xyz/l/x8bVv1k4q9WhtpTKr_M-ENHOK3PhNrJSLNAIlJXSyAZRiThGJk2-x3oOu4h_GhWU/index.m3u8
+民視旅遊台,http://caonima.898757.xyz/l/7jYJxzSQRIJlI16zm3gUBOb0tyAfy3I1WK7Oi6vZeFfRuP6qLlhEGoadGFut5ezy/index.m3u8
+滾動力rollor,http://caonima.898757.xyz/l/vy3CU5C0AaoVGiUw6SVb_cVIiK4TKOQjw-0Sx72rM6vIiPg5AVfNT1lpeZA5KQGn/index.m3u8
+amc電影台,http://caonima.898757.xyz/l/LFyj9Uv8rCqY_BP0gHbOdS9qeZ8gEEQipZePzladUdDYxwsgtGCfZ6RJI7AudoYX/index.m3u8
+CinemaWorld,http://caonima.898757.xyz/l/DE_skhCaAAWm_tUcSdFMItv2ZtYZvt76snae57SKMYAkyLoNKjJ76LGGnxm0Z9sA/index.m3u8
+HITS頻道,http://caonima.898757.xyz/l/HtixQu_abRieyyIKMQQ1qa_nhUzWrT3O-ds4C9RHXW_4UfOvQNrEnYTTaaI92SVb/index.m3u8
+My Cinema Europe HD 我的歐洲電影,http://caonima.898757.xyz/l/1h94ygj_cRvqP2OV5OCzAa4Yor7HudWWD2abaCFAquJIJhpFm0iiayHTYXQt15qq/index.m3u8
+ROCK Action,http://caonima.898757.xyz/l/kJ40VBg-Jqr75q78nbsxk_0Lz2mUJ-d9ygIQkG1Q7iPFIGhVTmvbBkuc35grWHER/index.m3u8
+ROCK Xstream搖滾極限頻道,http://caonima.898757.xyz/l/SRpw-AE1sSRhzo76jmPXXqcD8gl6FAMTZAeFYuOmergUTe3F1C0zhVANhuNf13DM/index.m3u8
+wedotv Movies,http://caonima.898757.xyz/l/phxiLeBhSxLXzMQeYqStZ58uzxt6Yx8wH4ZNKH1lvgQbseuXiFqlzQc8MVIzfEV3/index.m3u8
+八大精彩台,http://caonima.898757.xyz/l/4oF3WyvwVyGNruime1dLdLlmsAaYvYaMCoWV2DI3UoF189pH46OlLe_vwgcrfR_h/index.m3u8
+公視戲劇,http://caonima.898757.xyz/l/hcxtglT1B4N2PxzdKLWXrwondoC6-l0aGyCPSUnQoBBPnpXywKgz9GJY9TXD2d88/index.m3u8
+影迷數位紀實台,http://caonima.898757.xyz/l/kNYpmbGRol5GjTO9r2JBf2ftlJkngx-w1I0v6j1Y-lodJiloOGTTMNVXZsmb7bEG/index.m3u8
+影迷數位電影台,http://caonima.898757.xyz/l/iRuTC2pd1md27QK9hSy04aSHTnaQLSbU9-6Xws8imc4WLQ_JmA4F1s0-WENCtbjt/index.m3u8
+民視影劇台,http://caonima.898757.xyz/l/so_8aRVQR2Hpiwt-TAzMtWn07PY5Em8Ye3vdIvHm_wB-LpRv9RCA66ZDcNTH28F9/index.m3u8
+經典電影台,http://caonima.898757.xyz/l/gQ5bvHY4PC8uBF_w3jro8-wCo8vxdax10BsOm6B56xB8qd5-SaoXt_alUWOZIhrl/index.m3u8
+視納華仁紀實頻道,http://caonima.898757.xyz/l/2-Bh6LW5cX4IppxdBZ40OutsWrqEXjh3bG87StpDR0Wdn4oKEGKrRv16XgdNUb0L/index.m3u8
+采昌影劇台,http://caonima.898757.xyz/l/EJVzyybpr8SKlzgfSAuCGJVrdOE32UBfwpWtw7MQwm358VwpkG8lUvFQyumcJNEv/index.m3u8
+金光布袋戲,http://caonima.898757.xyz/l/LUZfpD5XkbREN620cwPu9yYLQXTq0iJy6PDy7RV3d_uUbK1UkS_ajJsLNJEEhAhq/index.m3u8
+靖天戲劇台,http://caonima.898757.xyz/l/T-4YbHZHFbx4mA6yKjYsRh_14mqLdHg9WyNLYxddJSvTZIt58njqM38JRXVmKIyk/index.m3u8
+靖天映畫,http://caonima.898757.xyz/l/i0W8gAd2Z4ynDomJliHVTQoRJL2dkZnGZedhjDF8NjhclfV7zq0ldctRNOFUagOu/index.m3u8
+靖天電影台,http://caonima.898757.xyz/l/OzFmaZkffuvJRUWTu8wttjMVCc2oQDJDRtaeRzOsXnVD9IPxAXbAtXQQ7JYxkIBc/index.m3u8
+靖洋戲劇台,http://caonima.898757.xyz/l/AEvoh6qLokAcfefLFxrBPb0pw7lEYOPSqBr7Cp5nSyTjRPsaWk4AXRHT7lJzqaNY/index.m3u8
+國會頻道1,http://caonima.898757.xyz/l/UVbfaJ-_F_2AZLuGT3hBAU9cpGaHpKzD-nSf-4U2hJQ0aXXLr3a-AwTDLEQvMB16/index.m3u8
+國會頻道2,http://caonima.898757.xyz/l/8HraVbvFmVo6wgrlHHwY_BPNmUSADrRH4uOcAB8iGTcKNRE5Sz1hXaoQGEOWZwEu/index.m3u8
+东森幼幼 Yoyo TV,http://caonima.898757.xyz/l/EvcLPaa76TLtTmjQFSro5KOXhn3oGZBvPZmYUbWdt4X8wHgUf3q5s3xVmv2imPen/index.m3u8
+美亚电影,http://caonima.898757.xyz/l/T0c460B_fZZ49pZyLh5CAv79tpsnSMXZ-_jpXWatZxuCG8yoIr7HMnJbym1XMox9/index.m3u8
+Singapore (),#genre#
+Channel 5,http://xsmt.ccwu.cc/xsmt/smt.php?id=1601
+Channel 5 backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2788
+Channel 8,http://xsmt.ccwu.cc/xsmt/smt.php?id=1602
+Channel 8 backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2789
+Channel U,http://xsmt.ccwu.cc/xsmt/smt.php?id=286
+Channel U backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2790
+Suria,http://xsmt.ccwu.cc/xsmt/smt.php?id=284
+Suria backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2791
+Vasantham,http://xsmt.ccwu.cc/xsmt/smt.php?id=287
+Vasantham backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2792
+CNA,http://xsmt.ccwu.cc/xsmt/smt.php?id=2793
+CNA backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2664
+马来西亚 (),#genre#
+TV1,http://xsmt.ccwu.cc/xsmt/smt.php?id=1667
+TV1 backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2702
+TV2,http://xsmt.ccwu.cc/xsmt/smt.php?id=3
+TV2 backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2954
+TV3,http://xsmt.ccwu.cc/xsmt/smt.php?id=1652
+TV3 SD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2829
+TV3 backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2894
+TV3 backup2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2895
+TV5,http://xsmt.ccwu.cc/xsmt/smt.php?id=2840
+NTV7,http://xsmt.ccwu.cc/xsmt/smt.php?id=4
+8TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=292
+TV9,http://xsmt.ccwu.cc/xsmt/smt.php?id=6
+Al-Hijrah,http://xsmt.ccwu.cc/xsmt/smt.php?id=25
+Al-Hijrah (Back up 1),http://xsmt.ccwu.cc/xsmt/smt.php?id=2723
+Quran,http://xsmt.ccwu.cc/xsmt/smt.php?id=2843
+Sunnah,http://xsmt.ccwu.cc/xsmt/smt.php?id=2844
+Bernama,http://xsmt.ccwu.cc/xsmt/smt.php?id=27
+Awani,http://xsmt.ccwu.cc/xsmt/smt.php?id=26
+Ceria,http://xsmt.ccwu.cc/xsmt/smt.php?id=2650
+Oasis,http://xsmt.ccwu.cc/xsmt/smt.php?id=1465
+Boo,http://xsmt.ccwu.cc/xsmt/smt.php?id=2253
+Citra,http://xsmt.ccwu.cc/xsmt/smt.php?id=2718
+Citra backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2818
+Prima,http://xsmt.ccwu.cc/xsmt/smt.php?id=1466
+Prima backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2658
+Prima backup_1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2924
+Ria,http://xsmt.ccwu.cc/xsmt/smt.php?id=2621
+Ria-3,http://xsmt.ccwu.cc/xsmt/smt.php?id=2773
+Ria backup_1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2925
+Awesome TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2012
+Aura,http://xsmt.ccwu.cc/xsmt/smt.php?id=2744
+Sensasi,http://xsmt.ccwu.cc/xsmt/smt.php?id=2750
+Siar,http://xsmt.ccwu.cc/xsmt/smt.php?id=2786
+Rania,http://xsmt.ccwu.cc/xsmt/smt.php?id=2687
+Astro Rusi,http://xsmt.ccwu.cc/xsmt/smt.php?id=2836
+WION,http://xsmt.ccwu.cc/xsmt/smt.php?id=2837
+Astro MTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2775
+HBO Family,http://xsmt.ccwu.cc/xsmt/smt.php?id=2711
+Showcase,http://xsmt.ccwu.cc/xsmt/smt.php?id=2528
+RTM Asean,http://xsmt.ccwu.cc/xsmt/smt.php?id=2838
+HGTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2508
+TLC,http://xsmt.ccwu.cc/xsmt/smt.php?id=1595
+Foodnetwork Hd,http://xsmt.ccwu.cc/xsmt/smt.php?id=2615
+Axn HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1023
+HBO HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1015
+HBO Signature,http://xsmt.ccwu.cc/xsmt/smt.php?id=2722
+HBO Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=2782
+Dreamworks,http://xsmt.ccwu.cc/xsmt/smt.php?id=2785
+Nickelodeon,http://xsmt.ccwu.cc/xsmt/smt.php?id=1985
+Nick Jr,http://xsmt.ccwu.cc/xsmt/smt.php?id=1986
+Cartoon Network,http://xsmt.ccwu.cc/xsmt/smt.php?id=959
+Asia Food Network,http://xsmt.ccwu.cc/xsmt/smt.php?id=1042
+Animal Planet (Eng),http://xsmt.ccwu.cc/xsmt/smt.php?id=2011
+NatGeo Wild HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2106
+TvN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2123
+KBS World,http://xsmt.ccwu.cc/xsmt/smt.php?id=2629
+Astro Badminton,http://xsmt.ccwu.cc/xsmt/smt.php?id=2832
+Sony HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2340
+tvN Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2300
+Astrol Kplus,http://xsmt.ccwu.cc/xsmt/smt.php?id=2697
+One,http://xsmt.ccwu.cc/xsmt/smt.php?id=2294
+AEC,http://xsmt.ccwu.cc/xsmt/smt.php?id=38
+AOD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2688
+华丽台 HD (Wah Lai Toi),http://xsmt.ccwu.cc/xsmt/smt.php?id=1077
+欢喜台 HD(Hua Hee Tai),http://xsmt.ccwu.cc/xsmt/smt.php?id=1076
+Astro QJ,http://xsmt.ccwu.cc/xsmt/smt.php?id=1623
+TVB Jade,http://xsmt.ccwu.cc/xsmt/smt.php?id=2728
+爱奇艺 iQiyi,http://xsmt.ccwu.cc/xsmt/smt.php?id=1889
+TVB 星河台  Xing He,http://xsmt.ccwu.cc/xsmt/smt.php?id=1050
+Discovery Asia,http://xsmt.ccwu.cc/xsmt/smt.php?id=2888
+Dmax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2889
+Astro Badminton 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2833
+TVB Asia,http://xsmt.ccwu.cc/xsmt/smt.php?id=2729
+TVB Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=2730
+TVB Classic,http://xsmt.ccwu.cc/xsmt/smt.php?id=2731
+Celestial Classic,http://xsmt.ccwu.cc/xsmt/smt.php?id=1587
+Celestial Movies HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1941
+Rock Actions,http://xsmt.ccwu.cc/xsmt/smt.php?id=2713
+Rock Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=2714
+Bollyone,http://xsmt.ccwu.cc/xsmt/smt.php?id=2693
+Astro Sunmusic,http://xsmt.ccwu.cc/xsmt/smt.php?id=2694
+Thangathirai,http://xsmt.ccwu.cc/xsmt/smt.php?id=2841
+Vinmeen,http://xsmt.ccwu.cc/xsmt/smt.php?id=2842
+Vellithirai,http://xsmt.ccwu.cc/xsmt/smt.php?id=2816
+Eurosport,http://xsmt.ccwu.cc/xsmt/smt.php?id=2890
+Arena,http://xsmt.ccwu.cc/xsmt/smt.php?id=2651
+Arena 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2710
+Arena Bola 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2691
+Arena Bola 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2781
+Astro LOL,http://xsmt.ccwu.cc/xsmt/smt.php?id=2835
+Al_Jazeera,http://xsmt.ccwu.cc/xsmt/smt.php?id=2893
+BBC World News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2113
+CNBC,http://xsmt.ccwu.cc/xsmt/smt.php?id=265
+Bloomberg TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2884
+RTM Sports HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1745
+DW,http://xsmt.ccwu.cc/xsmt/smt.php?id=2886
+France 24,http://xsmt.ccwu.cc/xsmt/smt.php?id=2887
+Skynews,http://xsmt.ccwu.cc/xsmt/smt.php?id=2891
+NHK Premium,http://xsmt.ccwu.cc/xsmt/smt.php?id=2892
+Siar backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2930
+Mango TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2945
+Panda TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2946
+CNN News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2955
+体育频道 (),#genre#
+Astro PL 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=1788
+Astro PL 1 (Back Up 1),http://xsmt.ccwu.cc/xsmt/smt.php?id=2820
+Astro PL 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2821
+Supersports 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=1789
+Astro Grandstand,http://xsmt.ccwu.cc/xsmt/smt.php?id=2822
+Astro Grandstand (Back Up 1),http://xsmt.ccwu.cc/xsmt/smt.php?id=1790
+Astro Football,http://xsmt.ccwu.cc/xsmt/smt.php?id=2823
+Astro Football (Back Up 1),http://xsmt.ccwu.cc/xsmt/smt.php?id=1791
+Astro W-Sports,http://xsmt.ccwu.cc/xsmt/smt.php?id=2834
+Astro Cricket,http://xsmt.ccwu.cc/xsmt/smt.php?id=2653
+Astro Golf,http://xsmt.ccwu.cc/xsmt/smt.php?id=2611
+Astro Sports Plus,http://xsmt.ccwu.cc/xsmt/smt.php?id=2610
+SPOTV 1 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2709
+SPO TV 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2628
+Astro Beinsports 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2825
+Astro Beinsports 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2826
+Astro Beinsports 3,http://xsmt.ccwu.cc/xsmt/smt.php?id=2827
+Astro Badminton,http://xsmt.ccwu.cc/xsmt/smt.php?id=2832
+Astro Badminton 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2935
+Astro Badminton 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2833
+Elta体育1台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2871
+Elta體育2台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1541
+Elta體育3台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2578
+Elta体育4台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2922
+NBA TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=1694
+WWE,http://xsmt.ccwu.cc/xsmt/smt.php?id=1922
+博斯高球2 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2085
+博斯网球 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2086
+Eurosport,http://xsmt.ccwu.cc/xsmt/smt.php?id=2890
+Arena,http://xsmt.ccwu.cc/xsmt/smt.php?id=2651
+Arena 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2710
+Arena Bola 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2691
+Arena Bola 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2781
+RTM Sports HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1745
+TVRi National,http://xsmt.ccwu.cc/xsmt/smt.php?id=1622
+CCTV-5 體育,http://xsmt.ccwu.cc/xsmt/smt.php?id=1631
+CCTV-5+ 體育,http://xsmt.ccwu.cc/xsmt/smt.php?id=890
+Tnt Sports 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2764
+TNT Sports 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2765
+TNT Sports 3,http://xsmt.ccwu.cc/xsmt/smt.php?id=2766
+TNT Sports 4,http://xsmt.ccwu.cc/xsmt/smt.php?id=2767
+DAZN 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2869
+DAZN 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2870
+Rugby Pass TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2695
+Skysports Cricket,http://xsmt.ccwu.cc/xsmt/smt.php?id=2861
+Skysports EPL,http://xsmt.ccwu.cc/xsmt/smt.php?id=2862
+Skysports F1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2863
+Skysports Golf,http://xsmt.ccwu.cc/xsmt/smt.php?id=2864
+Skysports Main Event,http://xsmt.ccwu.cc/xsmt/smt.php?id=2865
+Skysports Mix,http://xsmt.ccwu.cc/xsmt/smt.php?id=2866
+Skysports Racing,http://xsmt.ccwu.cc/xsmt/smt.php?id=2867
+Skysports Football,http://xsmt.ccwu.cc/xsmt/smt.php?id=2931
+Skysports News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2932
+Skysports Arena,http://xsmt.ccwu.cc/xsmt/smt.php?id=2933
+Skysports Action,http://xsmt.ccwu.cc/xsmt/smt.php?id=2934
+印度尼西亚 (),#genre#
+RCTI,http://xsmt.ccwu.cc/xsmt/smt.php?id=47
+Kompass TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=43
+Berita Satu,http://xsmt.ccwu.cc/xsmt/smt.php?id=2066
+Indosiar HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1032
+Metro TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=1014
+SCTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=44
+AnTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2064
+MNC TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=1887
+Trans 7,http://xsmt.ccwu.cc/xsmt/smt.php?id=2065
+Transtv,http://xsmt.ccwu.cc/xsmt/smt.php?id=2005
+JTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2069
+Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+Tvone,http://xsmt.ccwu.cc/xsmt/smt.php?id=2006
+TVMU,http://xsmt.ccwu.cc/xsmt/smt.php?id=2061
+GTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2263
+RTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2606
+Jak TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2264
+iNews TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2265
+Daai TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2266
+Net TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2267
+Animax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2291
+EWTN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2268
+AlQuran AlKareem,http://xsmt.ccwu.cc/xsmt/smt.php?id=2270
+Tawaf TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2271
+Vision Prime,http://xsmt.ccwu.cc/xsmt/smt.php?id=2272
+Muslim TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2273
+Music TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2275
+Lifestyle&Fashion,http://xsmt.ccwu.cc/xsmt/smt.php?id=2276
+Entertain,http://xsmt.ccwu.cc/xsmt/smt.php?id=2304
+Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=2292
+Warner TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2293
+SCM,http://xsmt.ccwu.cc/xsmt/smt.php?id=2295
+Thrill,http://xsmt.ccwu.cc/xsmt/smt.php?id=2297
+Hits Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2299
+tvN Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2300
+One,http://xsmt.ccwu.cc/xsmt/smt.php?id=2294
+天映頻道Celestial Movies,http://xsmt.ccwu.cc/xsmt/smt.php?id=2427
+Rock Actions,http://xsmt.ccwu.cc/xsmt/smt.php?id=2713
+Rock Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=2714
+Diar_Indo,http://xsmt.ccwu.cc/xsmt/smt.php?id=2896
+TVRi National,http://xsmt.ccwu.cc/xsmt/smt.php?id=1622
+中国 (),#genre#
+CCTV-1 綜合,http://xsmt.ccwu.cc/xsmt/smt.php?id=710
+CCTV-2 財經,http://xsmt.ccwu.cc/xsmt/smt.php?id=711
+CCTV-3 綜藝,http://xsmt.ccwu.cc/xsmt/smt.php?id=712
+CCTV-4 中文國際,http://xsmt.ccwu.cc/xsmt/smt.php?id=2626
+CCTV-4 中文國際 (備:1),http://xsmt.ccwu.cc/xsmt/smt.php?id=1515
+CCTV-6 電影,http://xsmt.ccwu.cc/xsmt/smt.php?id=501
+CCTV-7 軍事農業,http://xsmt.ccwu.cc/xsmt/smt.php?id=717
+CCTV-8 電視劇,http://xsmt.ccwu.cc/xsmt/smt.php?id=718
+CCTV-9 紀錄,http://xsmt.ccwu.cc/xsmt/smt.php?id=719
+CCTV-10 科教,http://xsmt.ccwu.cc/xsmt/smt.php?id=720
+CCTV-11 戲曲,http://xsmt.ccwu.cc/xsmt/smt.php?id=721
+CCTV-12 社會與法,http://xsmt.ccwu.cc/xsmt/smt.php?id=722
+CCTV-14 少兒,http://xsmt.ccwu.cc/xsmt/smt.php?id=2013
+CCTV-15 音樂,http://xsmt.ccwu.cc/xsmt/smt.php?id=726
+湖南卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=690
+浙江卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=693
+江苏卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=691
+CCTV-13 新聞與頻道,http://xsmt.ccwu.cc/xsmt/smt.php?id=723
+深圳卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=1832
+福建东南卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=697
+广东南方卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=601
+广东卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2057
+北京卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=605
+珠江台,http://xsmt.ccwu.cc/xsmt/smt.php?id=609
+广西卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=606
+CGTN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2562
+湖北卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=608
+四川卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=701
+东方卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2229
+凤凰卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=60
+鳳凰資訊,http://xsmt.ccwu.cc/xsmt/smt.php?id=61
+CCTV-5 體育,http://xsmt.ccwu.cc/xsmt/smt.php?id=1631
+CCTV-5+ 體育,http://xsmt.ccwu.cc/xsmt/smt.php?id=890
+香港 (),#genre#
+翡翠台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1939
+翡翠台 (Back up 1),http://xsmt.ccwu.cc/xsmt/smt.php?id=2831
+iNews 互動新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1619
+J 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=1615
+珍珠台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1617
+凤凰香港,http://xsmt.ccwu.cc/xsmt/smt.php?id=1345
+无线财经资讯台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1820
+RHK 31,http://xsmt.ccwu.cc/xsmt/smt.php?id=1823
+VIUTV1,http://xsmt.ccwu.cc/xsmt/smt.php?id=1825
+RHK 32,http://xsmt.ccwu.cc/xsmt/smt.php?id=2230
+凤凰卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=60
+鳳凰資訊,http://xsmt.ccwu.cc/xsmt/smt.php?id=61
+TVB Asia,http://xsmt.ccwu.cc/xsmt/smt.php?id=2729
+TVB Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=2730
+TVB Classic,http://xsmt.ccwu.cc/xsmt/smt.php?id=2731
+Viu6,http://xsmt.ccwu.cc/xsmt/smt.php?id=2469
+台湾 (),#genre#
+TVBS 歡樂台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1936
+TVBS HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=735
+中天娱乐 CTI Entertaiment,http://xsmt.ccwu.cc/xsmt/smt.php?id=529
+中天综合 CTI Metro,http://xsmt.ccwu.cc/xsmt/smt.php?id=741
+中天亚洲台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1967
+台视 TTV HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=744
+台视综合台,http://xsmt.ccwu.cc/xsmt/smt.php?id=745
+中视 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1988
+民视 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2479
+民视台湾台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2033
+华视 CTS HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2032
+公视 CTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=530
+八大第一 GTV First,http://xsmt.ccwu.cc/xsmt/smt.php?id=752
+八大综合 GTV Metro,http://xsmt.ccwu.cc/xsmt/smt.php?id=754
+八大戏剧 GTV Drama,http://xsmt.ccwu.cc/xsmt/smt.php?id=753
+八大娱乐 GTV Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=110
+HBO_HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=898
+HBO_HITS,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
+HBO Signature Taiwan,http://xsmt.ccwu.cc/xsmt/smt.php?id=2868
+Hollywood Movies,http://xsmt.ccwu.cc/xsmt/smt.php?id=278
+三立台湾 Sanli Taiwan,http://xsmt.ccwu.cc/xsmt/smt.php?id=543
+三立戏剧台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2236
+三立综合 Sanli Metro,http://xsmt.ccwu.cc/xsmt/smt.php?id=756
+三立都会台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2026
+东森综合 ETTV Metro,http://xsmt.ccwu.cc/xsmt/smt.php?id=118
+东森戏剧 ETTV Drama,http://xsmt.ccwu.cc/xsmt/smt.php?id=546
+公视2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2830
+大爱1台,http://xsmt.ccwu.cc/xsmt/smt.php?id=550
+龙华戏剧 Lunghua Drama,http://xsmt.ccwu.cc/xsmt/smt.php?id=811
+龙华经典台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2079
+龙华偶像,http://xsmt.ccwu.cc/xsmt/smt.php?id=812
+AXN Taiwan,http://xsmt.ccwu.cc/xsmt/smt.php?id=906
+靖天国际台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2018
+CINEMAX,http://xsmt.ccwu.cc/xsmt/smt.php?id=496
+年代新闻,http://xsmt.ccwu.cc/xsmt/smt.php?id=825
+纬来日本台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2048
+纬来电影台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2049
+纬来体育台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2051
+纬来综合台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2053
+纬来育乐,http://xsmt.ccwu.cc/xsmt/smt.php?id=2470
+纬来精彩,http://xsmt.ccwu.cc/xsmt/smt.php?id=2472
+DW (Deutsch),http://xsmt.ccwu.cc/xsmt/smt.php?id=440
+好消息 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2023
+大爱2台,http://xsmt.ccwu.cc/xsmt/smt.php?id=508
+亚洲美食,http://xsmt.ccwu.cc/xsmt/smt.php?id=2035
+亚洲旅游 TLC Asia,http://xsmt.ccwu.cc/xsmt/smt.php?id=2055
+东森电影 ETTV Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=924
+阿里郎 Arirang,http://xsmt.ccwu.cc/xsmt/smt.php?id=2080
+博斯运动 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2083
+博斯运动 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2084
+东森洋片 ETTV Western,http://xsmt.ccwu.cc/xsmt/smt.php?id=763
+龙华洋片 Lunghua Western,http://xsmt.ccwu.cc/xsmt/smt.php?id=810
+博斯无限,http://xsmt.ccwu.cc/xsmt/smt.php?id=2087
+MTV Live,http://xsmt.ccwu.cc/xsmt/smt.php?id=2046
+龙祥时代,http://xsmt.ccwu.cc/xsmt/smt.php?id=2024
+EYETV 旅游,http://xsmt.ccwu.cc/xsmt/smt.php?id=2100
+靖天卡通台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1585
+EYETV 戏剧,http://xsmt.ccwu.cc/xsmt/smt.php?id=2101
+华艺中文台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2078
+东森幼幼 Yoyo TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=969
+美亚电影,http://xsmt.ccwu.cc/xsmt/smt.php?id=2099
+爱尔达戏剧台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2043
+TVBS News 新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=738
+Asia Food Network,http://xsmt.ccwu.cc/xsmt/smt.php?id=1042
+東森新聞 ETTV News,http://xsmt.ccwu.cc/xsmt/smt.php?id=544
+東森財經新聞 ETTV Business,http://xsmt.ccwu.cc/xsmt/smt.php?id=761
+中天新聞 CTI News,http://xsmt.ccwu.cc/xsmt/smt.php?id=1923
+非凡新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=575
+台視新聞台 TTV News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2502
+民視新聞台 FTV News,http://xsmt.ccwu.cc/xsmt/smt.php?id=746
+Elta体育1台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2871
+Elta體育2台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1541
+Elta體育3台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2578
+Elta体育4台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2922
+博斯高球2 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2085
+博斯网球 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2086
+寰宇新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2501
+中視新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1989
+探索频道,http://xsmt.ccwu.cc/xsmt/smt.php?id=2878
+DAZN 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2869
+DAZN 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2870
+Catchplay电影台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2936
+动物星球,http://xsmt.ccwu.cc/xsmt/smt.php?id=2937
+壹新闻,http://xsmt.ccwu.cc/xsmt/smt.php?id=2944
+印度 (),#genre#
+Sun TV HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=127
+Star Vijay,http://xsmt.ccwu.cc/xsmt/smt.php?id=1648
+Colors Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=2666
+Sun Music,http://xsmt.ccwu.cc/xsmt/smt.php?id=2127
+Astro Sunlife,http://xsmt.ccwu.cc/xsmt/smt.php?id=2763
+Astro Vaanavil,http://xsmt.ccwu.cc/xsmt/smt.php?id=2749
+Zee Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=130
+Zee Business,http://xsmt.ccwu.cc/xsmt/smt.php?id=1593
+News 18 Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1946
+Adithya,http://xsmt.ccwu.cc/xsmt/smt.php?id=2665
+Makkal TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=1196
+Zee Action,http://xsmt.ccwu.cc/xsmt/smt.php?id=131
+Astro KTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2770
+Zee TV HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=364
+Zee Cinema HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=365
+Color HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=366
+Starplus HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2771
+Picture HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=367
+Zee News,http://xsmt.ccwu.cc/xsmt/smt.php?id=368
+Asianet,http://xsmt.ccwu.cc/xsmt/smt.php?id=1474
+Asianet News,http://xsmt.ccwu.cc/xsmt/smt.php?id=1924
+Discovery World Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1834
+History Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1836
+NatGeo Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1838
+Natgeo Wild Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1839
+Discovery Kids Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1841
+Sony Yay Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1927
+Sun TV India,http://xsmt.ccwu.cc/xsmt/smt.php?id=2279
+Starmaa HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2463
+Starmaa Movies HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2464
+Vijay Super,http://xsmt.ccwu.cc/xsmt/smt.php?id=2772
+Bollyone,http://xsmt.ccwu.cc/xsmt/smt.php?id=2693
+Astro Sunmusic,http://xsmt.ccwu.cc/xsmt/smt.php?id=2694
+Thangathirai,http://xsmt.ccwu.cc/xsmt/smt.php?id=2841
+Vinmeen,http://xsmt.ccwu.cc/xsmt/smt.php?id=2842
+Sony Pictures HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2857
+Vellithirai,http://xsmt.ccwu.cc/xsmt/smt.php?id=2816
+新闻频道 (),#genre#
+ABC News,http://xsmt.ccwu.cc/xsmt/smt.php?id=1766
+iNews 互動新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1619
+CBS HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1768
+CBSN HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1769
+CCTV-13 新聞與頻道,http://xsmt.ccwu.cc/xsmt/smt.php?id=723
+CGTN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2562
+DW (Deutsch),http://xsmt.ccwu.cc/xsmt/smt.php?id=440
+Fox News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2535
+NHK World,http://xsmt.ccwu.cc/xsmt/smt.php?id=2392
+TVBS News 新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=738
+Al-Jazeera,http://xsmt.ccwu.cc/xsmt/smt.php?id=1089
+Bloomberg News,http://xsmt.ccwu.cc/xsmt/smt.php?id=267
+東森新聞 ETTV News,http://xsmt.ccwu.cc/xsmt/smt.php?id=544
+東森財經新聞 ETTV Business,http://xsmt.ccwu.cc/xsmt/smt.php?id=761
+中天新聞 CTI News,http://xsmt.ccwu.cc/xsmt/smt.php?id=1923
+非凡新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=575
+台視新聞台 TTV News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2502
+民視新聞台 FTV News,http://xsmt.ccwu.cc/xsmt/smt.php?id=746
+寰宇新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2501
+中視新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1989
+Al_Jazeera,http://xsmt.ccwu.cc/xsmt/smt.php?id=2893
+BBC World News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2113
+BBC World News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2717
+CNBC,http://xsmt.ccwu.cc/xsmt/smt.php?id=265
+Bloomberg TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2884
+DW,http://xsmt.ccwu.cc/xsmt/smt.php?id=2886
+France 24,http://xsmt.ccwu.cc/xsmt/smt.php?id=439
+France 24,http://xsmt.ccwu.cc/xsmt/smt.php?id=2887
+Skynews,http://xsmt.ccwu.cc/xsmt/smt.php?id=2891
+Skynews,http://xsmt.ccwu.cc/xsmt/smt.php?id=2220
+NHK Premium,http://xsmt.ccwu.cc/xsmt/smt.php?id=2892
+壹新闻,http://xsmt.ccwu.cc/xsmt/smt.php?id=2944
+CNN News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2955
+CNN backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2956
+儿童频道 (),#genre#
+Baby TV Eng,http://xsmt.ccwu.cc/xsmt/smt.php?id=2255
+CBeebies,http://xsmt.ccwu.cc/xsmt/smt.php?id=2282
+Kids TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2281
+Momo TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=241
+Animax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2291
+Baby TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2073
+MiaoMi,http://xsmt.ccwu.cc/xsmt/smt.php?id=2283
+靖天卡通台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1585
+东森幼幼 Yoyo TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=969
+Nickelodeon,http://xsmt.ccwu.cc/xsmt/smt.php?id=1985
+Nick Jr,http://xsmt.ccwu.cc/xsmt/smt.php?id=1986
+Cartoon Network,http://xsmt.ccwu.cc/xsmt/smt.php?id=959
+电影频道 (),#genre#
+CCTV-6 電影,http://xsmt.ccwu.cc/xsmt/smt.php?id=501
+HBO_HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=898
+HBO_HITS,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
+HBO Signature Taiwan,http://xsmt.ccwu.cc/xsmt/smt.php?id=2868
+Hollywood Movies,http://xsmt.ccwu.cc/xsmt/smt.php?id=278
+AXN Taiwan,http://xsmt.ccwu.cc/xsmt/smt.php?id=906
+CINEMAX,http://xsmt.ccwu.cc/xsmt/smt.php?id=496
+Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+大爱2台,http://xsmt.ccwu.cc/xsmt/smt.php?id=508
+东森电影 ETTV Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=924
+东森洋片 ETTV Western,http://xsmt.ccwu.cc/xsmt/smt.php?id=763
+龙华洋片 Lunghua Western,http://xsmt.ccwu.cc/xsmt/smt.php?id=810
+Animax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2291
+龙祥时代,http://xsmt.ccwu.cc/xsmt/smt.php?id=2024
+Movies Now HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2256
+Star Movies HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2258
+华艺中文台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2078
+Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=2292
+Warner TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2293
+美亚电影,http://xsmt.ccwu.cc/xsmt/smt.php?id=2099
+SCM,http://xsmt.ccwu.cc/xsmt/smt.php?id=2295
+Thrill,http://xsmt.ccwu.cc/xsmt/smt.php?id=2297
+HBO Family,http://xsmt.ccwu.cc/xsmt/smt.php?id=2711
+Axn HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1023
+HBO HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1015
+Hits Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2299
+HBO Signature,http://xsmt.ccwu.cc/xsmt/smt.php?id=2722
+HBO Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=2782
+Dreamworks,http://xsmt.ccwu.cc/xsmt/smt.php?id=2785
+tvN Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2300
+Astrol Kplus,http://xsmt.ccwu.cc/xsmt/smt.php?id=2697
+One,http://xsmt.ccwu.cc/xsmt/smt.php?id=2294
+天映頻道Celestial Movies,http://xsmt.ccwu.cc/xsmt/smt.php?id=2427
+Celestial Classic,http://xsmt.ccwu.cc/xsmt/smt.php?id=1587
+Rock Actions,http://xsmt.ccwu.cc/xsmt/smt.php?id=2713
+Rock Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=2714
+Catchplay电影台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2936
+纪录频道 (),#genre#
+CI,http://xsmt.ccwu.cc/xsmt/smt.php?id=1243
+Asia Travel,http://xsmt.ccwu.cc/xsmt/smt.php?id=479
+亚洲美食,http://xsmt.ccwu.cc/xsmt/smt.php?id=2035
+NatGeo HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2235
+Fashion TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2117
+History,http://xsmt.ccwu.cc/xsmt/smt.php?id=472
+BBC Earth HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2037
+BBC Earth Lifestyle,http://xsmt.ccwu.cc/xsmt/smt.php?id=2038
+亚洲旅游 TLC Asia,http://xsmt.ccwu.cc/xsmt/smt.php?id=2055
+MTV Live,http://xsmt.ccwu.cc/xsmt/smt.php?id=2046
+HGTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2508
+TLC,http://xsmt.ccwu.cc/xsmt/smt.php?id=1595
+Foodnetwork Hd,http://xsmt.ccwu.cc/xsmt/smt.php?id=2615
+Asia Food Network,http://xsmt.ccwu.cc/xsmt/smt.php?id=1042
+Animal Planet (Eng),http://xsmt.ccwu.cc/xsmt/smt.php?id=2011
+NatGeo Wild HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2106
+Discovery Asia,http://xsmt.ccwu.cc/xsmt/smt.php?id=2888
+Dmax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2889
+探索频道,http://xsmt.ccwu.cc/xsmt/smt.php?id=2878
+动物星球,http://xsmt.ccwu.cc/xsmt/smt.php?id=2937
+泰国 (),#genre#
+Channel 3 Thailand,http://xsmt.ccwu.cc/xsmt/smt.php?id=458
+Channel 5 Thailand,http://xsmt.ccwu.cc/xsmt/smt.php?id=459
+Channel 7 Thailand,http://xsmt.ccwu.cc/xsmt/smt.php?id=460
+MCOT HD Thailand-1,http://xsmt.ccwu.cc/xsmt/smt.php?id=1000
+PPTV Thailand1,http://xsmt.ccwu.cc/xsmt/smt.php?id=1001
+Thai Thai,http://xsmt.ccwu.cc/xsmt/smt.php?id=1794
+Amarin,http://xsmt.ccwu.cc/xsmt/smt.php?id=2239
+Ch 8,http://xsmt.ccwu.cc/xsmt/smt.php?id=2240
+GmmOne,http://xsmt.ccwu.cc/xsmt/smt.php?id=2241
+Mono,http://xsmt.ccwu.cc/xsmt/smt.php?id=2242
+Thairath,http://xsmt.ccwu.cc/xsmt/smt.php?id=2243
+Workpoint,http://xsmt.ccwu.cc/xsmt/smt.php?id=2245
+Gmm Channel,http://xsmt.ccwu.cc/xsmt/smt.php?id=2246
+Nation,http://xsmt.ccwu.cc/xsmt/smt.php?id=2247
+Tnn24,http://xsmt.ccwu.cc/xsmt/smt.php?id=2248
+Nbt,http://xsmt.ccwu.cc/xsmt/smt.php?id=2249
+New,http://xsmt.ccwu.cc/xsmt/smt.php?id=2250
+TPTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2251
+T Sports 7,http://xsmt.ccwu.cc/xsmt/smt.php?id=2948
+True 4U,http://xsmt.ccwu.cc/xsmt/smt.php?id=2949
+Thai One HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2950
+英国 (),#genre#
+BBC 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2215
+BBC 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2216
+CBBC,http://xsmt.ccwu.cc/xsmt/smt.php?id=2217
+More4,http://xsmt.ccwu.cc/xsmt/smt.php?id=2218
+Freesports,http://xsmt.ccwu.cc/xsmt/smt.php?id=2219
+Pick TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2221
+itv 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2222
+itv 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2223
+CGTN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2562
+Euronews,http://xsmt.ccwu.cc/xsmt/smt.php?id=2226
+Channel 4,http://xsmt.ccwu.cc/xsmt/smt.php?id=2227
+DW (Deutsch),http://xsmt.ccwu.cc/xsmt/smt.php?id=440
+NatGeo HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2235
+CBeebies,http://xsmt.ccwu.cc/xsmt/smt.php?id=2282
+History,http://xsmt.ccwu.cc/xsmt/smt.php?id=472
+Kids TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2281
+BBC Earth HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2037
+BBC Earth Lifestyle,http://xsmt.ccwu.cc/xsmt/smt.php?id=2038
+MTV Live,http://xsmt.ccwu.cc/xsmt/smt.php?id=2046
+Star Movies HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2258
+NHK World,http://xsmt.ccwu.cc/xsmt/smt.php?id=2392
+Warner TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2293
+Thrill,http://xsmt.ccwu.cc/xsmt/smt.php?id=2297
+HGTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2508
+TLC,http://xsmt.ccwu.cc/xsmt/smt.php?id=1595
+Axn HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1023
+HBO HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1015
+Hits Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2299
+Al-Jazeera,http://xsmt.ccwu.cc/xsmt/smt.php?id=1089
+Nickelodeon,http://xsmt.ccwu.cc/xsmt/smt.php?id=1985
+Nick Jr,http://xsmt.ccwu.cc/xsmt/smt.php?id=1986
+Bloomberg News,http://xsmt.ccwu.cc/xsmt/smt.php?id=267
+Animal Planet (Eng),http://xsmt.ccwu.cc/xsmt/smt.php?id=2011
+NatGeo Wild HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2106
+BBC World News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2224
+CNBC,http://xsmt.ccwu.cc/xsmt/smt.php?id=265
+France 24,http://xsmt.ccwu.cc/xsmt/smt.php?id=439
+Skynews,http://xsmt.ccwu.cc/xsmt/smt.php?id=2220
+越南 (),#genre#
+ANTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2751
+VTV 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2752
+VTV 3,http://xsmt.ccwu.cc/xsmt/smt.php?id=2753
+VTV 4,http://xsmt.ccwu.cc/xsmt/smt.php?id=2872
+VTV 6,http://xsmt.ccwu.cc/xsmt/smt.php?id=2873
+HTV 7,http://xsmt.ccwu.cc/xsmt/smt.php?id=2754
+HTV 9,http://xsmt.ccwu.cc/xsmt/smt.php?id=2755
+THVL HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2874
+TBKTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2875
+BTV HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2876
+CTV HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2877
+韩国 (),#genre#
+Arirang HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2421
+Yonhap News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2416
+CBS,http://xsmt.ccwu.cc/xsmt/smt.php?id=1975
+EBS 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2419
+EBS2,http://xsmt.ccwu.cc/xsmt/smt.php?id=1976
+EBS Plus2,http://xsmt.ccwu.cc/xsmt/smt.php?id=1977
+SBS Plus,http://xsmt.ccwu.cc/xsmt/smt.php?id=1978
+YTN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2410
+KBS World 24,http://xsmt.ccwu.cc/xsmt/smt.php?id=2411
+YTN Science,http://xsmt.ccwu.cc/xsmt/smt.php?id=2412
+YTN Korean,http://xsmt.ccwu.cc/xsmt/smt.php?id=2413
+YTN DMB,http://xsmt.ccwu.cc/xsmt/smt.php?id=2414
+Apps TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2415
+All the Kpop,http://xsmt.ccwu.cc/xsmt/smt.php?id=2417
+J the Kpop,http://xsmt.ccwu.cc/xsmt/smt.php?id=2418
+EBS Kids,http://xsmt.ccwu.cc/xsmt/smt.php?id=2420
+CGNTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2422
+日本 (),#genre#
+NHK-総合-2,http://xsmt.ccwu.cc/xsmt/smt.php?id=1397
+NHK-E,http://xsmt.ccwu.cc/xsmt/smt.php?id=1398
+テレビ朝日 Asahi TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=1400
+JET 綜合,http://xsmt.ccwu.cc/xsmt/smt.php?id=1394
+テレビ東京 Tokyo TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=1402
+TOKYOMX,http://xsmt.ccwu.cc/xsmt/smt.php?id=1404
+NHKBS1,http://xsmt.ccwu.cc/xsmt/smt.php?id=1412
+NHKBSプレミア Premium,http://xsmt.ccwu.cc/xsmt/smt.php?id=1413
+BSジャパン 181,http://xsmt.ccwu.cc/xsmt/smt.php?id=1417
+BSフジ BS Fuji,http://xsmt.ccwu.cc/xsmt/smt.php?id=1418
+CNA Japan,http://xsmt.ccwu.cc/xsmt/smt.php?id=1439
+BS-TBS,http://xsmt.ccwu.cc/xsmt/smt.php?id=2075
+NHK Oaska,http://xsmt.ccwu.cc/xsmt/smt.php?id=2076
+NHK World,http://xsmt.ccwu.cc/xsmt/smt.php?id=2392
+大陸 (cn),#genre#
+CCTV-1综合,http://173.208.212.130:8181/720p/cctv1.m3u8
+CCTV-2财经,http://173.208.212.130:8181/720p/cctv2.m3u8
+CCTV-3综艺,http://173.208.212.130:8181/720p/cctv3.m3u8
+CCTV-4中文国际,http://173.208.212.130:8181/720p/cctv4.m3u8
+CCTV-5体育,http://173.208.212.130:8181/720p/cctv5.m3u8
+CCTV-6电影,http://173.208.212.130:8181/720p/cctv6.m3u8
+CCTV-7国防军事,http://173.208.212.130:8181/720p/cctv7.m3u8
+CCTV-8电视剧,http://173.208.212.130:8181/720p/cctv8.m3u8
+CCTV-9纪录,http://173.208.212.130:8181/720p/cctv9.m3u8
+CCTV-10科教,http://173.208.212.130:8181/720p/cctv10.m3u8
+CCTV-11戏曲,http://173.208.212.130:8181/720p/cctv11.m3u8
+CCTV-12社会与法,http://173.208.212.130:8181/720p/cctv12.m3u8
+CCTV-13新闻,http://173.208.212.130:8181/720p/cctv13.m3u8
+CCTV-14少儿,http://173.208.212.130:8181/720p/cctv14.m3u8
+CCTV-15音乐,http://173.208.212.130:8181/720p/cctv15.m3u8
+CCTV-16奥林匹克,http://173.208.212.130:8181/720p/cctv16.m3u8
+CCTV-17农业农村,http://173.208.212.130:8181/720p/cctv17.m3u8
+CCTV-5+HD,http://173.208.212.130:8181/720p/cctv5p.m3u8
+CCTV-4K超高清,http://173.208.212.130:8181/720p/cctv4k.m3u8
+CCTV-8K超高清,http://173.208.212.130:8181/720p/cctv8k.m3u8
+重温经典,http://173.208.212.130:8181/720p/cwjd.m3u8
+CCTV-第一剧场,http://173.208.212.130:8181/720p/dyjc.m3u8
+CCTV-风云剧场,http://173.208.212.130:8181/720p/fyjc.m3u8
+CCTV-怀旧剧场,http://173.208.212.130:8181/720p/hjjc.m3u8
+CCTV-兵器科技,http://173.208.212.130:8181/720p/gfjs.m3u8
+CCTV-女性时尚,http://173.208.212.130:8181/720p/nxss.m3u8
+CCTV-世界地理,http://173.208.212.130:8181/720p/sjdl.m3u8
+CCTV-卫生健康,http://173.208.212.130:8181/720p/wsjk.m3u8
+CCTV-央视文化精品,http://173.208.212.130:8181/720p/ysjp.m3u8
+CCTV-风云音乐,http://173.208.212.130:8181/720p/fyyy.m3u8
+CCTV-央视台球,http://173.208.212.130:8181/720p/ystq.m3u8
+CCTV-风云足球,http://173.208.212.130:8181/720p/fyzq.m3u8
+CCTV-高尔夫网球,http://173.208.212.130:8181/720p/gefwq.m3u8
+湖南卫视,http://173.208.212.130:8181/720p/hnws.m3u8
+河北卫视,http://173.208.212.130:8181/720p/hews.m3u8
+山东卫视,http://173.208.212.130:8181/720p/sdws.m3u8
+天津卫视,http://173.208.212.130:8181/720p/tjws.m3u8
+安徽卫视,http://173.208.212.130:8181/720p/ahws.m3u8
+北京卫视,http://173.208.212.130:8181/720p/bjws.m3u8
+东方卫视,http://173.208.212.130:8181/720p/dfws.m3u8
+广东卫视,http://173.208.212.130:8181/720p/gdws.m3u8
+河南卫视,http://173.208.212.130:8181/720p/haws.m3u8
+江苏卫视,http://173.208.212.130:8181/720p/jsws.m3u8
+深圳卫视,http://173.208.212.130:8181/720p/szws.m3u8
+浙江卫视,http://173.208.212.130:8181/720p/zjws.m3u8
+CCTV-1综合,http://173.208.212.130:8181/1080p/cctv1.m3u8
+CCTV-2财经,http://173.208.212.130:8181/1080p/cctv2.m3u8
+CCTV-3综艺,http://173.208.212.130:8181/1080p/cctv3.m3u8
+CCTV-4中文国际,http://173.208.212.130:8181/1080p/cctv4.m3u8
+CCTV-5体育,http://173.208.212.130:8181/1080p/cctv5.m3u8
+CCTV-6电影,http://173.208.212.130:8181/1080p/cctv6.m3u8
+CCTV-7国防军事,http://173.208.212.130:8181/1080p/cctv7.m3u8
+CCTV-8电视剧,http://173.208.212.130:8181/1080p/cctv8.m3u8
+CCTV-9纪录,http://173.208.212.130:8181/1080p/cctv9.m3u8
+CCTV-10科教,http://173.208.212.130:8181/1080p/cctv10.m3u8
+CCTV-11戏曲,http://173.208.212.130:8181/1080p/cctv11.m3u8
+CCTV-12社会与法,http://173.208.212.130:8181/1080p/cctv12.m3u8
+CCTV-13新闻,http://173.208.212.130:8181/1080p/cctv13.m3u8
+CCTV-14少儿,http://173.208.212.130:8181/1080p/cctv14.m3u8
+CCTV-15音乐,http://173.208.212.130:8181/1080p/cctv15.m3u8
+CCTV-16奥林匹克,http://173.208.212.130:8181/1080p/cctv16.m3u8
+CCTV-17农业农村,http://173.208.212.130:8181/1080p/cctv17.m3u8
+CCTV-5+HD,http://173.208.212.130:8181/1080p/cctv5p.m3u8
+湖南卫视,http://173.208.212.130:8181/1080p/hnws.m3u8
+浙江卫视,http://173.208.212.130:8181/1080p/zjws.m3u8
+江苏卫视,http://173.208.212.130:8181/1080p/jsws.m3u8
+劲爆体育,http://173.208.212.130:8181/1080p/jbty.m3u8
+成龙影院,http://173.208.212.130:8181/1080p/vlcl.m3u8
+周星驰影院,http://173.208.212.130:8181/1080p/vlzxc.m3u8
+林正英影院,http://173.208.212.130:8181/1080p/vllzy.m3u8
+邵氏楚原专场,http://173.208.212.130:8181/1080p/sscy.m3u8
+邵氏功夫电影,http://173.208.212.130:8181/1080p/ssgf.m3u8
+邵氏女侠,http://173.208.212.130:8181/1080p/ssnx.m3u8
+邵氏奇案,http://173.208.212.130:8181/1080p/ssqa.m3u8
+邵氏武侠电影,http://173.208.212.130:8181/1080p/sswx.m3u8
+邵氏喜剧电影,http://173.208.212.130:8181/1080p/ssxj.m3u8
+邵氏张彻专场,http://173.208.212.130:8181/1080p/sszc.m3u8
+Tokyo (JP),#genre#
+NHK G HD,https://ri.shinori.my.id/pxx.php?shk_cid=hdgd01
+NHK E HD,https://ri.shinori.my.id/pxx.php?shk_cid=hdgd02
+NTV HD,https://ri.shinori.my.id/pxx.php?shk_cid=hdgd03
+TBS HD,https://ri.shinori.my.id/pxx.php?shk_cid=hdgd04
+Fuji TV HD,https://ri.shinori.my.id/pxx.php?shk_cid=hdgd05
+TV Asahi HD,https://ri.shinori.my.id/pxx.php?shk_cid=hdgd06
+TV Tokyo HD,https://ri.shinori.my.id/pxx.php?shk_cid=hdgd07
+TOKYO MX1 HD,https://ri.shinori.my.id/pxx.php?shk_cid=hdgd08
+NHK G,https://ri.shinori.my.id/pxx.php?shk_cid=gd01
+NHK E,https://ri.shinori.my.id/pxx.php?shk_cid=gd02
+NTV,https://ri.shinori.my.id/pxx.php?shk_cid=gd03
+TBS,https://ri.shinori.my.id/pxx.php?shk_cid=gd04
+Fuji TV,https://ri.shinori.my.id/pxx.php?shk_cid=gd05
+TV Asahi,https://ri.shinori.my.id/pxx.php?shk_cid=gd06
+TV Tokyo,https://ri.shinori.my.id/pxx.php?shk_cid=gd07
+TOKYO MX1,https://ri.shinori.my.id/pxx.php?shk_cid=gd08
+Kansai (JP),#genre#
+NHK G Osaka,https://ri.shinori.my.id/pxx.php?shk_cid=gx06
+MBS,https://ri.shinori.my.id/pxx.php?shk_cid=gx01
+ABC,https://ri.shinori.my.id/pxx.php?shk_cid=gx02
+Kansai TV,https://ri.shinori.my.id/pxx.php?shk_cid=gx03
+ytv,https://ri.shinori.my.id/pxx.php?shk_cid=gx04
+TV Osaka,https://ri.shinori.my.id/pxx.php?shk_cid=gx05
+SUN,https://ri.shinori.my.id/pxx.php?shk_cid=gx07
+BS (JP),#genre#
+NHK BS,https://ri.shinori.my.id/pxx.php?shk_cid=bs11
+BS NTV,https://ri.shinori.my.id/pxx.php?shk_cid=bs02
+BS Asahi,https://ri.shinori.my.id/pxx.php?shk_cid=bs03
+BS TBS,https://ri.shinori.my.id/pxx.php?shk_cid=bs04
+BS TV Tokyo,https://ri.shinori.my.id/pxx.php?shk_cid=bs05
+BS Fuji,https://ri.shinori.my.id/pxx.php?shk_cid=bs06
+NHK BS4K,https://ri.shinori.my.id/pxx.php?shk_cid=bs01
+WOWOW Prime,https://ri.shinori.my.id/pxx.php?shk_cid=bs12
+WOWOW Cinema,https://ri.shinori.my.id/pxx.php?shk_cid=bs07
+WOWOW Live,https://ri.shinori.my.id/pxx.php?shk_cid=bs20
+BS 10 Star Channel,https://ri.shinori.my.id/pxx.php?shk_cid=bs08
+JSport 1,https://ri.shinori.my.id/pxx.php?shk_cid=bs18
+JSport 2,https://ri.shinori.my.id/pxx.php?shk_cid=bs19
+JSport 3,https://ri.shinori.my.id/pxx.php?shk_cid=bs21
+JSport 4,https://ri.shinori.my.id/pxx.php?shk_cid=bs22
+Green Channel,https://ri.shinori.my.id/pxx.php?shk_cid=bs14
+Animax,https://ri.shinori.my.id/pxx.php?shk_cid=bs15
+Nihon Eiga Senmon,https://ri.shinori.my.id/pxx.php?shk_cid=bs23
+Sky A,https://ri.shinori.my.id/pxx.php?shk_cid=cs01
+Fishing Vision,https://ri.shinori.my.id/pxx.php?shk_cid=bs25
+Disney Channel,https://ri.shinori.my.id/pxx.php?shk_cid=bs24
+JCOM BS,https://ri.shinori.my.id/pxx.php?shk_cid=bs31
+CS (JP),#genre#
+Jidaigeki Senmon,https://ri.shinori.my.id/pxx.php?shk_cid=cs04
+Toei Channel,https://ri.shinori.my.id/pxx.php?shk_cid=cs27
+Eisei Gekijo,https://ri.shinori.my.id/pxx.php?shk_cid=cs22
+Family Gekijyo,https://ri.shinori.my.id/pxx.php?shk_cid=cs20
+Movie Plus,https://ri.shinori.my.id/pxx.php?shk_cid=cs14
+Home Drama Channel,https://ri.shinori.my.id/pxx.php?shk_cid=cs05
+Tabi Channel,https://ri.shinori.my.id/pxx.php?shk_cid=cs12
+Fuji TV Next,https://ri.shinori.my.id/pxx.php?shk_cid=cs26
+Sky A,https://ri.shinori.my.id/pxx.php?shk_cid=cs01
+GAORA SPORTS,https://ri.shinori.my.id/pxx.php?shk_cid=cs17
+Golf Network,https://ri.shinori.my.id/pxx.php?shk_cid=cs03
+Nittele G+,https://ri.shinori.my.id/pxx.php?shk_cid=cs02
+Mondo TV,https://ri.shinori.my.id/pxx.php?shk_cid=cs21
+Channel Ginga,https://ri.shinori.my.id/pxx.php?shk_cid=cs29
+Space Shower TV,https://ri.shinori.my.id/pxx.php?shk_cid=bs26
+Music Japan TV,https://ri.shinori.my.id/pxx.php?shk_cid=cs06
+Kayo Pops,https://ri.shinori.my.id/pxx.php?shk_cid=cs13
+MTV,https://ri.shinori.my.id/pxx.php?shk_cid=cs18
+LaLa TV,https://ri.shinori.my.id/pxx.php?shk_cid=cs19
+Takarazuka Sky Stage,https://ri.shinori.my.id/pxx.php?shk_cid=cs28
+Kids Staton TV,https://ri.shinori.my.id/pxx.php?shk_cid=cs07
+Cartoon Network,https://ri.shinori.my.id/pxx.php?shk_cid=cs25
+National Geographic Japan,https://ri.shinori.my.id/pxx.php?shk_cid=cs10
+Disney Junior,https://ri.shinori.my.id/pxx.php?shk_cid=cs23
+Discovery Channel,https://ri.shinori.my.id/pxx.php?shk_cid=cs08
+Animal Planet,https://ri.shinori.my.id/pxx.php?shk_cid=cs24
+History,https://ri.shinori.my.id/pxx.php?shk_cid=cs09
+CNNj,https://ri.shinori.my.id/pxx.php?shk_cid=cs16
+BBC News,https://ri.shinori.my.id/pxx.php?shk_cid=cs15
+TBS News,https://ri.shinori.my.id/pxx.php?shk_cid=cs11
